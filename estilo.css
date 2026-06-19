@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    padding: 20px;
+}
+
+.contenedor{
+    max-width: 500px;
+    width: 100%;
+    padding: 25px 30px;
+    background-color: mediumaquamarine;
+    border-radius: 10px;
+    margin: auto;
+}
+
+
+#errores,
+#resultados{
+    width: 100%;
+    max-width: 400px;
+    min-height: 100px;
+    margin: 20px auto;
+}
+
+#resultados{
+    min-height: 200px;
+}
+
+.titulo{
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    color: brown;
+    margin-bottom: 20px;
+}
+
+.input{
+    width: 100%;
+    max-width: 300px;
+    height: 35px;
+    background-color: rgb(189, 245, 189);
+}
+
+#frec{
+    width: 20px;
+    height: 20px;
+}
+
+fieldset{
+    width: 100%;
+    border: 4px solid orangered;
+    border-radius: 10px;
+    background: rgb(75, 155, 138);
+    padding: 15px;
+}
+
+legend{
+    color: darkblue;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+label,
+select,
+button{
+    font-size: 20px;
+}
+
+button{
+    padding: 8px 15px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: white;
+}
+
+
+@media (max-width: 768px){
+
+    .contenedor{
+        padding: 20px;
+    }
+
+    .titulo{
+        font-size: 22px;
+    }
+
+    label,
+    select,
+    button{
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 480px){
+
+    .contenedor{
+        padding: 15px;
+    }
+
+    .titulo{
+        font-size: 20px;
+    }
+
+    label,
+    select,
+    button{
+        font-size: 16px;
+    }
+
+    .input{
+        max-width: 100%;
+    }
+
+    footer{
+        height: auto;
+        padding: 20px 0;
+    }
+}
